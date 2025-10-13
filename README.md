@@ -51,13 +51,13 @@ Before you begin, ensure you have the following installed:
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/yourusername/igi-test.git
+   git clone https://github.com/jjulianto/nuxt-ecommerce-platform.git
    ```
 
 2. **Change current directory to the project folder**
 
    ```bash
-   cd igi-test
+   cd nuxt-ecommerce-platform
    ```
 
 3. **Install dependencies**
@@ -124,7 +124,7 @@ You can use any account from [Fake Store API users](https://fakestoreapi.com/use
 
 **Julianto**
 
-- GitHub: [@jjulianto](https://github.com/jjulianto)
+- GitHub: [jjulianto](https://github.com/jjulianto)
 
 ## 📚 Additional Information
 
