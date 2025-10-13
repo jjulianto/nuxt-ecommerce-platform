@@ -128,18 +128,12 @@ You can use any account from [Fake Store API users](https://fakestoreapi.com/use
 
 ## 📚 Additional Information
 
-### Data Persistence
+### Features Highlights
 
-Since Fake Store API is a read-only demo API, all Create/Update/Delete operations are:
-
-1. Sent to the API for demonstration purposes
-2. Stored locally in browser localStorage
-3. Merged with API data on page reload
-
-To reset all local changes:
-
-```javascript
-// In browser console
-localStorage.clear()
-location.reload()
-```
+- ✅ **Authentication & Authorization** - Role-based access control
+- ✅ **Admin Dashboard** - Complete CRUD operations for products and users
+- ✅ **Shopping Experience** - Cart, checkout, and order confirmation
+- ✅ **Multi-language** - Full i18n support (English & Indonesian)
+- ✅ **Responsive Design** - Mobile-first approach, works on all devices
+- ✅ **State Management** - Pinia stores with persistent data
+- ✅ **Modern UI** - Tailwind CSS 4 with smooth transitions
